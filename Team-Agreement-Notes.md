@@ -1,3 +1,5 @@
+Originally taken on [docs](https://docs.google.com/document/d/13OdRliDlukUwFJYK3mK-2zAeCJ89qpRi_u-jPrCckg8/edit?usp=sharing)
+
 **What do we want to get out of the project?**
 
 * Mobile Development
