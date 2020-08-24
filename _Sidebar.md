@@ -1,8 +1,6 @@
 # Contents
 - [[Home|Home]]
 - [[Degin|Design]]
-    - [[Wireframes|Wireframes]]
-    - [[App Presentation|App-presentation]]
 - [[Contributions|Contributions]]
 - [[Meetings|Meetings]]
     - [[14th August|2020-08-14]]
