@@ -11,3 +11,4 @@
     - [[25th August|2020-08-25]]
     - [[31st August|2020-08-31]]
     - [[1st September|2020-09-01]]
+    - [[8th September|2020-09-08]]
