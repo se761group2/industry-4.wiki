@@ -13,4 +13,5 @@
     - [[1st September|2020-09-01]]
     - [[3rd September|2020-09-03]]
     - [[4th September|2020-09-04]]
+    - [[7th September|2020-09-07]]
     - [[8th September|2020-09-08]]
