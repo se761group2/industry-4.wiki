@@ -2,9 +2,9 @@ This is a template for the meeting minutes:
 
 # [Date]
 
-**Start Time**: 
+**Start Time**: 11am
 
-**End Time**: 
+**End Time**: 11:30am
 
 **Location**: Discord
 
